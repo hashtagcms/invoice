@@ -1,0 +1,62 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="HashtagCMS Invoice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#042F2E"/>
+      <stop offset="0.6" stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F766E"/>
+      <stop offset="0.55" stop-color="#14B8A6"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="1120" cy="90" r="260" fill="#ffffff" fill-opacity="0.05"/>
+  <circle cx="1210" cy="560" r="190" fill="#ffffff" fill-opacity="0.05"/>
+
+  <g transform="translate(110,120)">
+    <rect width="200" height="200" rx="46" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3"/>
+    <g transform="scale(0.78125)">
+    <!-- invoice sheet with folded corner -->
+    <path d="M84 40 H150 L186 76 V202 a14 14 0 0 1 -14 14 H84 a14 14 0 0 1 -14 -14 V54 a14 14 0 0 1 14 -14 Z" fill="#ffffff"/>
+    <path d="M150 40 V62 a14 14 0 0 0 14 14 H186 Z" fill="#0F766E" fill-opacity="0.2"/>
+
+    <!-- "#" invoice-number mark (a nod to HashtagCMS) -->
+    <g stroke="#0F766E" stroke-width="4.5" stroke-linecap="round">
+      <line x1="97" y1="62" x2="93" y2="88"/>
+      <line x1="109" y1="62" x2="105" y2="88"/>
+      <line x1="88" y1="70" x2="116" y2="70"/>
+      <line x1="86" y1="81" x2="114" y2="81"/>
+    </g>
+    <rect x="124" y="72" width="22" height="6" rx="3" fill="#0F766E" fill-opacity="0.35"/>
+
+    <!-- item lines -->
+    <rect x="88" y="108" width="84" height="6" rx="3" fill="#0F766E" fill-opacity="0.22"/>
+    <rect x="88" y="124" width="66" height="6" rx="3" fill="#0F766E" fill-opacity="0.22"/>
+    <rect x="88" y="140" width="76" height="6" rx="3" fill="#0F766E" fill-opacity="0.22"/>
+    <line x1="88" y1="160" x2="172" y2="160" stroke="#0F766E" stroke-opacity="0.25" stroke-width="2"/>
+
+    <!-- total -->
+    <rect x="88" y="177" width="22" height="6" rx="3" fill="#0F766E" fill-opacity="0.35"/>
+    <rect x="118" y="173" width="54" height="12" rx="6" fill="#0F766E"/>
+
+    <!-- paid / checked badge -->
+    <circle cx="182" cy="200" r="27" fill="#ffffff"/>
+    <circle cx="182" cy="200" r="21.5" fill="#10B981"/>
+    <path d="M171.5 200.5 L179 208 L193.5 192.5" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="350" y="220" font-size="86" font-weight="700" fill="#ffffff" letter-spacing="-1.5">Invoice</text>
+    <text x="354" y="272" font-size="28" font-weight="500" fill="#99F6E4" letter-spacing="6">HASHTAGCMS</text>
+    <text x="354" y="330" font-size="30" font-weight="400" fill="#E6FFFA">Configurable PDF invoices for Laravel.</text>
+    <text x="354" y="372" font-size="30" font-weight="400" fill="#E6FFFA">Nothing hardcoded, numbers that never repeat.</text>
+    <g transform="translate(110,470)"><rect width="176" height="46" rx="23" fill="#ffffff" fill-opacity="0.14"/><text x="88.0" y="30" text-anchor="middle" font-size="20" font-weight="600" fill="#ffffff">GST ready</text></g>
+    <g transform="translate(302,470)"><rect width="176" height="46" rx="23" fill="#ffffff" fill-opacity="0.14"/><text x="88.0" y="30" text-anchor="middle" font-size="20" font-weight="600" fill="#ffffff">Any currency</text></g>
+    <g transform="translate(494,470)"><rect width="206" height="46" rx="23" fill="#ffffff" fill-opacity="0.14"/><text x="103.0" y="30" text-anchor="middle" font-size="20" font-weight="600" fill="#ffffff">Safe numbering</text></g>
+    <g transform="translate(716,470)"><rect width="176" height="46" rx="23" fill="#ffffff" fill-opacity="0.14"/><text x="88.0" y="30" text-anchor="middle" font-size="20" font-weight="600" fill="#ffffff">Admin UI</text></g>
+    <g transform="translate(908,470)"><rect width="224" height="46" rx="23" fill="#ffffff" fill-opacity="0.14"/><text x="112.0" y="30" text-anchor="middle" font-size="20" font-weight="600" fill="#ffffff">Laravel 10 to 13</text></g>
+  </g>
+</svg>

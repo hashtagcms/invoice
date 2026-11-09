@@ -1,0 +1,70 @@
+{
+    "name": "hashtagcms/invoice",
+    "description": "Configurable, driver-based PDF invoice generation for Laravel and HashtagCMS",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "HashtagCMS",
+            "email": "hashtagcms.org@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "ext-json": "*",
+        "illuminate/support": "^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/database": "^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/view": "^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/filesystem": "^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/http": "^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/console": "^10.0 || ^11.0 || ^12.0 || ^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0 || ^9.0 || ^10.0 || ^11.0",
+        "phpunit/phpunit": "^10.5 || ^11.0 || ^12.0",
+        "mockery/mockery": "^1.6",
+        "dompdf/dompdf": "^2.0 || ^3.0",
+        "hashtagcms/hashtagcms": "^2.0.6 || ^3.0",
+        "bacon/bacon-qr-code": "^2.0 || ^3.0"
+    },
+    "suggest": {
+        "dompdf/dompdf": "Required by the default 'dompdf' PDF driver (already installed with barryvdh/laravel-dompdf).",
+        "barryvdh/laravel-dompdf": "Installs dompdf/dompdf; any of the two satisfies the default PDF driver.",
+        "hashtagcms/hashtagcms": "Enables the optional HashtagCMS admin module (Invoices menu, listing, settings).",
+        "bacon/bacon-qr-code": "Draws the UPI payment QR code on invoices that have a seller.upi id."
+    },
+    "autoload": {
+        "psr-4": {
+            "HashtagCms\\Invoice\\": "src/"
+        },
+        "files": [
+            "src/Helpers/InvoiceHelpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "HashtagCms\\Invoice\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "HashtagCms\\Invoice\\HashtagCmsInvoiceServiceProvider"
+            ],
+            "aliases": {
+                "Invoices": "HashtagCms\\Invoice\\Facades\\Invoices"
+            }
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "test:coverage": "vendor/bin/phpunit --coverage-text"
+    },
+    "config": {
+        "allow-plugins": {
+            "*": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
