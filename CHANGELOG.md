@@ -20,3 +20,6 @@ adheres to [Semantic Versioning](https://semver.org/).
 - Currency unit names and number system (international or Indian lakh/crore) for the total in words.
 - Default PDF font DejaVu Sans, so ₹ € £ ¥ print instead of `?`.
 - Events: `InvoiceRendering`, `InvoiceGenerated`, `InvoiceSaved`.
+
+### Fixed
+- **Fresh installs no longer fail in the module migration.** It gave user 1 a permission row before any user existed, so on a fresh install the foreign key failed and `php artisan migrate` stopped. The row is now added only when user 1 exists (admins see every module anyway).

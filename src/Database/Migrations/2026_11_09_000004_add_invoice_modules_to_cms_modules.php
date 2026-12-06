@@ -62,10 +62,14 @@ return new class extends Migration
             $slugToId[$slug] = $id;
 
             if ($hasPermissions) {
-                DB::table('cms_permissions')->updateOrInsert(
-                    ['module_id' => $id, 'user_id' => 1],
-                    ['readonly' => 0]
-                );
+                // Give user 1 (the first admin) the module, but only once that user exists: on a fresh
+                // install the migrations run before any user is created, and the foreign key would fail.
+                if (! Schema::hasTable('users') || DB::table('users')->where('id', 1)->exists()) {
+                    DB::table('cms_permissions')->updateOrInsert(
+                        ['module_id' => $id, 'user_id' => 1],
+                        ['readonly' => 0]
+                    );
+                }
             }
         }
     }
